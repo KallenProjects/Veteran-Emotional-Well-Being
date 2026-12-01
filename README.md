@@ -1,2 +1,3 @@
-# Finished
-Repo for completed projects.
+# Emotional Well-Being
+Repo for completed Emotional Well-Being analysis.
+
